@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Fidan: gövde ve iki yaprak -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="4.5"
+        android:strokeLineCap="round"
+        android:pathData="M54,76 L54,50" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,56 C54,45 45,38 34,38 C34,49 43,56 54,56 Z" />
+    <path
+        android:fillColor="#A7F3D0"
+        android:pathData="M54,50 C54,39 63,32 74,32 C74,43 65,50 54,50 Z" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="4.5"
+        android:strokeLineCap="round"
+        android:pathData="M42,76 L66,76" />
+</vector>
